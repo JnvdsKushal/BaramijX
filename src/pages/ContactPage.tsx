@@ -181,7 +181,7 @@ export default function ContactPage() {
                 className="inline-flex items-center gap-3 bg-white text-primary px-6 py-3 rounded-xl text-[16px] font-[700] hover:scale-105 transition-transform duration-300 shadow-lg"
               >
                 <Phone className="w-5 h-5" />
-                +1 (972) 482-3020
+                +1 214-667-3938
               </a>
               <p className="mt-4 text-[13px] opacity-80">
                 Available Mon-Fri, 9am-6pm PST
@@ -216,7 +216,7 @@ export default function ContactPage() {
                     Phone Number
                   </h3>
                   <a href="tel:+19724823020" className="text-muted-foreground text-[14px] hover:text-primary transition-colors">
-                    +1 (972) 482-3020
+                    +1 214-667-3938
                   </a>
                   <p className="text-muted-foreground text-[14px]">Mon-Fri, 9am-6pm PST</p>
                 </div>
@@ -415,7 +415,7 @@ export default function ContactPage() {
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
-                    placeholder="+1 (555) 123-4567"
+                    placeholder="+1 214-667-3938"
                     className="w-full px-4 py-6 rounded-xl"
                   />
                 </div>
